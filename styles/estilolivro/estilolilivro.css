@@ -1,0 +1,136 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f6;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+    color: #333;
+}
+
+.livros-wrapper {
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 1rem;
+    justify-content: center; 
+    padding: 1rem 0;
+}
+
+.livro {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1rem;
+    background-color: #f9f9f9;
+    text-align: center;
+    width: 250px; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.livro img {
+    max-width: 100%;
+    height: 180px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+.livro-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+}
+
+.livro-info h2 {
+    font-size: 1.2rem;
+    color: #333;
+    margin: 0;
+    word-wrap: break-word;
+}
+
+.btn-interesse {
+    margin-top: 1rem;
+    background-color: #007bff;
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-interesse:hover {
+    background-color: #0056b3;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.btn-container a {
+    text-decoration: none;
+    background-color: #007bff;
+    color: white;
+    padding: 0.7rem 1.5rem;
+    border-radius: 4px;
+    font-size: 1rem;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.btn-container a:hover {
+    background-color: #0056b3;
+}
+
+/* Contêiner dos botões */
+.btn-opt {
+    position: fixed;
+    bottom: 20px; /* Distância de 20px da parte inferior da tela */
+    left: 50%;
+    transform: translateX(-50%); /* Centraliza os botões horizontalmente */
+    display: flex;
+    gap: 1rem; /* Espaçamento entre os botões */
+    z-index: 9999; /* Garante que os botões fiquem acima de outros elementos */
+}
+
+/* Estilização dos botões */
+.btn-opt .btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    color: white;
+    background-color: #007bff;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    text-align: center;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-opt .btn:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
+.btn-opt .btn:active {
+    background-color: #003d80;
+    transform: scale(0.95);
+}
